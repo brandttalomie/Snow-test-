@@ -19,7 +19,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: brandttalomie/last-floe
-          ref: 5dbbb343cdc16bea806980c298b8ae8b1dd9f832
+          ref: bd13334d85b07cd9b60ccacb6df23f3acdfe6f8c
           path: source
           persist-credentials: false
       - uses: actions/setup-node@v4
